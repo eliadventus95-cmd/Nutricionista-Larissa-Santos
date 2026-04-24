@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Larissa Santos | Nutrição Clínica Premium</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #222;
+
+            /* FUNDO COM IMAGEM */
+            background:
+                linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.95)),
+                url('fundo.jpg') no-repeat center center;
+
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        /* ANIMAÇÃO */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #0f2a25, #1F5D50);
+            padding: 120px 20px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+            color: #fff;
+        }
+
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: 300;
+            opacity: .9;
+        }
+
+        .highlight {
+            color: #d4c48c
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 380px;
+            border-radius: 18px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, .35);
+        }
+
+        /* BOTÕES */
+        .btn {
+            display: inline-block;
+            padding: 16px 38px;
+            border-radius: 50px;
+            margin: 12px 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: .3s;
+        }
+
+        .btn-main {
+            background: #d4c48c;
+            color: #1c1c1c;
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: #fff;
+        }
+
+        .btn-instagram {
+            background: linear-gradient(45deg, #E1306C, #833AB4);
+            color: #fff;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px)
+        }
+
+        /* SEÇÕES */
+        section {
+            max-width: 1000px;
+            margin: 110px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 20px;
+            color: #1F5D50;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.9;
+            color: #444;
+        }
+
+        /* CARD */
+        .card {
+            background: #fff;
+            padding: 55px;
+            border-radius: 16px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, .05);
+        }
+
+        /* LISTA */
+        ul li {
+            margin: 12px 0;
+            color: #444;
+        }
+
+        /* RESULTADOS */
+        .result {
+            background: #f9fbfa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 15px;
+            font-style: italic;
+            border-left: 3px solid #d4c48c;
+        }
+
+        /* CTA */
+        .cta {
+            background: linear-gradient(135deg, #1F5D50, #2e7a6c);
+            color: #fff;
+            text-align: center;
+            padding: 90px 30px;
+            border-radius: 16px;
+        }
+
+        .cta h2 {
+            color: #fff;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-size: 13px;
+            color: #777;
+        }
+
+        /* MOBILE */
+        @media(max-width:768px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 38px;
+            }
+
+            .hero-image img {
+                max-width: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <div class="hero-text reveal">
+                <h1>
+                    Transforme seu corpo com<br>
+                    <span class="highlight">estratégia e acompanhamento profissional</span>
+                </h1>
+
+                <p>
+                    Nutrição personalizada para mulheres que querem resultado real,
+                    sem dietas restritivas e sem efeito sanfona.
+                </p>
+
+                <a class="btn btn-main" href="#cta">Quero minha transformação</a>
+                <a class="btn btn-whatsapp" href="https://wa.me/5573998274569">WhatsApp</a>
+                <a class="btn btn-instagram" href="https://instagram.com/nutri.larissasants"
+                    target="_blank">Instagram</a>
+            </div>
+
+            <div class="hero-image reveal">
+                <img src="larissa.jpg" alt="Larissa Santos Nutricionista">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="reveal">
+        <h2>Se você...</h2>
+        <p>
+            Já tentou várias dietas e não conseguiu manter,<br>
+            vive no efeito sanfona ou sente que nada funciona pra você...
+        </p>
+        <p><strong>O problema não é você. É a estratégia usada.</strong></p>
+    </section>
+
+    <section class="reveal">
+        <div class="card">
+            <h2>Sobre</h2>
+            <p><strong>Larissa Santos</strong> — Nutricionista especializada em emagrecimento feminino.</p>
+            <p>Atendimento focado em resultado real e acompanhamento individual.</p>
+        </div>
+    </section>
+
+    <section class="reveal">
+        <div class="card">
+            <h2>Método</h2>
+            <ul>
+                <li>Plano alimentar personalizado</li>
+                <li>Ajustes semanais</li>
+                <li>Acompanhamento no WhatsApp</li>
+                <li>Resultado sustentável</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="reveal">
+        <div class="card">
+            <h2>Resultados reais</h2>
+            <div class="result">“Perdi 10kg sem sofrimento.”</div>
+            <div class="result">“Consegui manter o resultado.”</div>
+        </div>
+    </section>
+
+    <section id="cta" class="reveal">
+        <div class="cta">
+            <h2>Agora é sua vez</h2>
+            <p>Atendimento exclusivo para mulheres comprometidas.</p>
+
+            <a class="btn btn-main" href="https://wa.me/5573998274569">
+                Começar agora
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 • Larissa Santos Nutrição Clínica Premium
+    </footer>
+
+    <script>
+        function reveal() {
+            const elements = document.querySelectorAll('.reveal');
+
+            elements.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+
+                if (elementTop < windowHeight - 80) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', reveal);
+        reveal();
+    </script>
+
+</body>
+
+</html>
